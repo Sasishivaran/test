@@ -1,0 +1,11 @@
+TicketID,actual,predictions,time_of_day,subject,length
+1,Support,Spam,02:00,Password reset issue,120
+2,Support,Support,14:00,Unable to login,200
+3,Spam,Support,02:00,Free coupons offer,80
+4,Support,Spam,23:00,Escalation: urgent billing error,300
+5,Spam,Spam,11:00,Win a free trip,90
+6,Support,Support,09:00,Account locked after update,150
+7,Support,Spam,02:00,Customer complaint: delayed response,250
+8,Spam,Support,15:00,Limited time discount,100
+9,Support,Support,10:00,Refund request,180
+10,Support,Spam,02:00,Escalation: outage report,400
